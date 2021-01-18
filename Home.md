@@ -12,3 +12,7 @@ Useful links;
 
 [Firmware TWRP](https://mifirm.net/model/cezanne.ttt)
 
+[sdat2img](https://github.com/xpirt/sdat2img)
+
+[brotil](https://github.com/google/brotli)
+
